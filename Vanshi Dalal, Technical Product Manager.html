@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Vanshi Dalal, Technical Product Manager</title>
+<meta name="claude:search" content="Portfolio website of Vanshi Dalal, a technical product manager and former software engineer. It shows product decisions, a confidence-threshold demo, work history, skills, education and contact links on a black page with amethyst accents.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700&family=IBM+Plex+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#08070b;--panel:#15121d;--text:#eeeaf6;--dim:#a49db5;--ame:#b48cff;--line:#2c2639;box-sizing:border-box;padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,0px)}
+*{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.65 "IBM Plex Sans",system-ui,sans-serif}
+main{max-width:860px;margin:auto;padding:0 22px}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.1;margin:0 0 14px}
+h1{font-size:clamp(2.4rem,8vw,4.6rem);letter-spacing:-.02em}
+h2{font-size:1.9rem}h3{font-size:1.2rem}
+section{padding:56px 0;border-top:1px solid var(--line)}
+header{padding:72px 0 56px}
+a{color:var(--ame);text-underline-offset:4px}
+a:focus-visible,input:focus-visible{outline:2px solid var(--ame);outline-offset:3px}
+nav{display:flex;flex-wrap:wrap;gap:22px;margin-top:26px}
+.dim{color:var(--dim)}
+.demo{background:var(--panel);border-radius:14px;padding:24px;margin-top:20px}
+input[type=range]{width:100%;accent-color:var(--ame);margin:12px 0}
+output{display:block;min-height:3.4em;font-weight:600}
+.row{display:grid;grid-template-columns:210px 1fr;gap:20px;padding:18px 0}
+@media(max-width:620px){.row{grid-template-columns:1fr;gap:4px}}
+p{margin:0 0 12px}
+</style>
+</head>
+<body>
+<main>
+<header>
+<h1>Vanshi Dalal</h1>
+<p style="font-size:1.35rem">Technical product manager who wrote production code first.</p>
+<p class="dim">I own the parts that are easy to hand off: API contracts, data models, retrieval quality and cutover sequencing. I’ve built across e-commerce, enterprise SaaS, security infrastructure and AI search.</p>
+<nav aria-label="Sections"><a href="#decisions">Decisions</a><a href="#work">Work</a><a href="#toolkit">Toolkit</a><a href="#contact">Contact</a></nav>
+</header>
+
+<section id="decisions">
+<h2>A wrong answer costs more than no answer</h2>
+<p>In the natural-language search I shipped, a low-confidence query about eligibility returns ranked links, not a generated answer. A golden-question set is re-run before each release. Answer acceptance rose from 58% to 81%, and zero-result searches fell from 22% to 7%.</p>
+<div class="demo">
+<label for="c">Try the rule: how confident is the system?</label>
+<input id="c" type="range" min="0" max="100" value="40">
+<output id="o" for="c" aria-live="polite"></output>
+<p class="dim">Illustration only. The 70% floor here is an example, not the production setting.</p>
+</div>
+<div class="row"><h3>Test before building</h3><p>A concierge test on eligibility rules stopped a rules-engine build that would have taken most of a quarter.</p></div>
+<div class="row"><h3>Spec the failures</h3><p>Retries, idempotency and third-party outages are written into the integration spec, not filed as bugs three sprints later.</p></div>
+<div class="row"><h3>Migrate by member risk</h3><p>In a legacy platform rebuild, registration and renewals go first and admin tooling goes last.</p></div>
+</section>
+
+<section id="work">
+<h2>Work</h2>
+<div class="row"><div><h3>Nexplay Secure</h3><span class="dim">Technical Product Manager<br>Sep 2025 to now</span></div><p>Sports and membership platforms for US clients, including an end-to-end replatform and AI search. Also security and network products: SD-WAN, managed Wi-Fi, MDR/EDR and Zero Trust.</p></div>
+<div class="row"><div><h3>Makse Group</h3><span class="dim">Technical Product Manager<br>May 2024 to Sep 2025</span></div><p>Finance and HCM apps on the Workday Marketplace, across two squads. Automated approval workflows cut turnaround by 40%.</p></div>
+<div class="row"><div><h3>Astound Digital</h3><span class="dim">Software Engineer<br>Aug 2021 to Apr 2024</span></div><p>E-commerce for Skechers, Nike and Under Armour. Built seven storefront modules, integrated Apple Pay, Razorpay and Stripe, and ran checkout A/B tests.</p></div>
+<div class="row"><div><h3>IIHT</h3><span class="dim">Software Engineer Trainee<br>Jan to Jun 2021</span></div><p>A CNN image classifier served through Flask on GCP, and a Python web-scraping pipeline.</p></div>
+</section>
+
+<section id="toolkit">
+<h2>Toolkit</h2>
+<div class="row"><h3>Discovery</h3><p>JTBD and switch interviews, opportunity solution trees, concierge and Wizard-of-Oz tests, Kano.</p></div>
+<div class="row"><h3>AI products</h3><p>Retrieval design, evaluation sets, hallucination guardrails, human review, cost and latency trade-offs.</p></div>
+<div class="row"><h3>Hands-on</h3><p>Python, Flask, Django, JavaScript, MongoDB, SQL, GCP, TensorFlow, REST API design.</p></div>
+<div class="row"><h3>Education</h3><p>MBA in International Business and Finance, IIT Patna (pursuing, 2022 to 2027). M.Sc. and B.Sc. in Computer Application and IT, Indus University.</p></div>
+</section>
+
+<section id="contact">
+<h2>Let’s talk</h2>
+<p><a href="mailto:vanshid1904@gmail.com">vanshid1904@gmail.com</a></p>
+<nav aria-label="Profiles"><a href="https://www.linkedin.com/in/vanshid/" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/vanshid" target="_blank" rel="noopener">GitHub</a><a href="https://medium.com/@vanshid" target="_blank" rel="noopener">Medium</a><a href="https://substack.com/@vanshid" target="_blank" rel="noopener">Substack</a></nav>
+</section>
+</main>
+<script>
+const c=document.getElementById('c'),o=document.getElementById('o');
+function u(){o.textContent=c.value+'% confidence: '+(c.value<70?'show ranked links and let the member check the source.':'show a generated answer.')}
+c.addEventListener('input',u);u();
+</script>
+</body>
+</html>
